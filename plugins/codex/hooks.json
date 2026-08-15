@@ -1,0 +1,15 @@
+{
+  "description": "CoachRay hooks (JSON over stdin/stdout). Codex custom statusLine is out of scope for V1.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node __COACHRAY_RUNTIME__/hook.js preToolUse"
+          }
+        ]
+      }
+    ]
+  }
+}

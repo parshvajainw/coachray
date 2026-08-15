@@ -1,0 +1,8 @@
+id: waste-loop
+action: nudge
+trigger: |
+  The same tool and target are used at least minRepeats times in one session.
+thresholds:
+  minRepeats: 3
+example_jsonl: '{"event":"postToolUse","tool":"Write","target":"src/app.ts","sessionId":"s1"}'
+expected_action: nudge

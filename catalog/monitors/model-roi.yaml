@@ -1,0 +1,20 @@
+id: model-roi
+action: nudge
+trigger: |
+  Heavy or expensive model with high or max effort on a tiny nit-level change.
+thresholds:
+  maxFilesChanged: 2
+  maxLinesChanged: 30
+  heavyModels:
+    - opus
+    - gpt-5
+    - max
+    - o3
+    - o1
+  highEffort:
+    - high
+    - max
+    - xhigh
+    - thinking
+example_jsonl: '{"event":"beforeSubmitPrompt","model":"claude-opus","effort":"max","filesChanged":1,"linesChanged":8,"taskClass":"nit"}'
+expected_action: nudge

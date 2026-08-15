@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "node __COACHRAY_RUNTIME__/hook.js beforeSubmitPrompt",
+        "timeout": 8
+      }
+    ]
+  }
+}

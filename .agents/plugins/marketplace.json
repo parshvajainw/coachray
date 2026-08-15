@@ -1,0 +1,13 @@
+{
+  "name": "coachray",
+  "plugins": [
+    {
+      "name": "coachray",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex"
+      },
+      "description": "CoachRay Codex plugin (skills + hooks; no custom statusLine)"
+    }
+  ]
+}

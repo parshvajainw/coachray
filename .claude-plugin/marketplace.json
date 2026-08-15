@@ -1,0 +1,13 @@
+{
+  "name": "coachray",
+  "owner": {
+    "name": "parshvajainw"
+  },
+  "plugins": [
+    {
+      "name": "coachray",
+      "source": "./plugins/claude",
+      "description": "CoachRay Claude Code plugin"
+    }
+  ]
+}

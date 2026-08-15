@@ -1,0 +1,15 @@
+{
+  "description": "CoachRay hooks (JSON over stdin/stdout)",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node __COACHRAY_RUNTIME__/hook.js beforeSubmitPrompt"
+          }
+        ]
+      }
+    ]
+  }
+}

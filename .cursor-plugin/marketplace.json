@@ -1,0 +1,20 @@
+{
+  "name": "coachray",
+  "displayName": "CoachRay",
+  "owner": {
+    "name": "parshvajainw",
+    "email": "parshvajainw@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Local agent ops marketplace: cost, security, and portable skills.",
+    "version": "0.1.0",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "coachray",
+      "source": "cursor",
+      "description": "CoachRay Cursor plugin: hooks, skills, statusline"
+    }
+  ]
+}
